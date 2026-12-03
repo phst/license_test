@@ -15,6 +15,7 @@
 .POSIX:
 .PHONY: all check clean
 .PHONY: MODULE.bazel.lock example/MODULE.bazel.lock
+.PHONY: docs/def.md
 .SUFFIXES:
 
 SHELL = /bin/sh
@@ -43,3 +44,7 @@ MODULE.bazel.lock:
 
 example/MODULE.bazel.lock:
 	cd example && $(BAZEL) mod graph > /dev/null
+
+docs/def.md:
+	$(BAZEL) build $(BAZELFLAGS) //docs:def.gen.md
+	cp bazel-bin/docs/def.gen.md $@
