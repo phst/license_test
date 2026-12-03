@@ -38,7 +38,7 @@ Replace the tag with a recent tag of the repository.
 Then you can use the [`license_test`](#license_test) rule described below.
 
 This approach is inspired by
-[`buildifier_test`](https://github.com/bazelbuild/buildtools/blob/main/buildifier/buildifier.bzl)
+[`buildifier_test`](https://github.com/bazel-contrib/buildtools/blob/main/buildifier/buildifier.bzl)
 with `no_sandbox`.
 """
 
