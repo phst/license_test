@@ -4,8 +4,7 @@
     "labels": ["dependencies"],
     "packageRules": [
         {
-            "matchManagers": ["bazel-module"],
-            "matchDepTypes": ["bazel_dep"],
+            "matchFileNames": ["MODULE.bazel"],
             "enabled": false
         }
     ]
