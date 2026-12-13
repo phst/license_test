@@ -91,5 +91,5 @@ def license_test(*, name, marker, ignore = None, **kwargs):
             # See https://github.com/bazelbuild/bazel/issues/15516.
             "external",
         ],
-        **kwargs
+        **kwargs,
     )
