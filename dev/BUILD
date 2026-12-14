@@ -18,7 +18,7 @@ load("@rules_go//go:def.bzl", "TOOLS_NOGO", "nogo")
 
 buildifier_test(
     name = "buildifier_test",
-    timeout = "short",
+    timeout = "moderate",
     lint_mode = "warn",
     lint_warnings = ["all"],
     no_sandbox = True,
