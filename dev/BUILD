@@ -1,4 +1,4 @@
-# Copyright 2025, 2026 Philipp Stephani
+# Copyright 2025 Philipp Stephani
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -22,12 +22,6 @@ buildifier_test(
     lint_mode = "warn",
     lint_warnings = ["all"],
     no_sandbox = True,
-    # TODO: Remove the next attribute once
-    # https://github.com/keith/buildifier-prebuilt/issues/184 is fixed.
-    target_compatible_with = select({
-        "@platforms//os:windows": ["@platforms//:incompatible"],
-        "//conditions:default": [],
-    }),
     workspace = "//:WORKSPACE",
 )
 
